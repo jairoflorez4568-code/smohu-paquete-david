@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMOHU · Anuncios v1 (borrador)</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070605;color:#F4EFE8;font:15px/1.5 Inter,system-ui,sans-serif;padding:32px}
+h1{font:900 42px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 8px}
+.intro{color:#A89E95;max-width:70ch;margin-bottom:28px}
+.grid{display:flex;flex-wrap:wrap;gap:28px}
+.caja{width:432px}
+.caja .marco{width:432px;height:540px;overflow:hidden;border:1px solid #2e2620;border-radius:6px}
+.caja .ad{transform:scale(.4);transform-origin:0 0;width:1080px;height:1350px}
+.caja p{font-size:13px;color:#A89E95;margin:8px 0 0}
+.ad{position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 12%,rgba(240,176,60,.24),transparent 46%),radial-gradient(ellipse at 8% 100%,rgba(200,29,37,.32),transparent 55%),#0E0B0A;color:#F4EFE8;box-sizing:border-box;padding:72px;display:flex;flex-direction:column;justify-content:space-between}
+.ad .marca{font:900 34px "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#F0B03C;position:relative;z-index:2}
+.ad h2{font:900 178px/.84 "Barlow Condensed",Impact,sans-serif;text-transform:uppercase;margin:0;position:relative;z-index:2}
+.ad .n{font:900 360px/.76 "Barlow Condensed",sans-serif;color:#C81D25;display:block}
+.ad .lead{font-size:40px;line-height:1.2;max-width:22ch;margin:0;position:relative;z-index:2}
+.ad .bloque{position:relative;z-index:2;background:#C81D25;padding:28px 36px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.ad .bloque .peso{font:900 64px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.ad .bloque .pie{font-size:26px;color:#F4EFE8;opacity:.9}
+.ad .precio{font:900 96px/.9 "Barlow Condensed",sans-serif;text-align:right}
+.ad .aviso{font:700 30px "Barlow Condensed",sans-serif;color:#F0B03C;text-transform:uppercase;text-align:right}
+.ad .boton{position:relative;z-index:2;align-self:flex-start;background:#F4EFE8;color:#0E0B0A;font:900 42px "Barlow Condensed",sans-serif;text-transform:uppercase;padding:14px 30px}
+/* Espacio para la foto que genera Higgsfield. Se reemplaza por la imagen final. */
+.foto{position:absolute;inset:0;z-index:1;background:linear-gradient(170deg,#3a2216,#8A5A33 45%,#1b0d08);display:flex;align-items:center;justify-content:center;color:rgba(244,239,232,.35);font:700 30px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;border:4px dashed rgba(240,176,60,.35);box-sizing:border-box}
+.foto.abajo{top:auto;height:62%}
+.foto-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+/* Velo: oscurece arriba y abajo para que el texto se lea sobre la foto */
+.velo{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(14,11,10,.85) 0%,rgba(14,11,10,.25) 28%,rgba(14,11,10,.2) 50%,rgba(14,11,10,.9) 100%)}
+.ad h2,.ad .lead,.ad .n{text-shadow:0 3px 18px rgba(0,0,0,.75)}
+.ad .lead{background:none;padding:0 0 0 22px;border-left:4px solid #C81D25;font-size:34px;line-height:1.25;letter-spacing:.01em;color:rgba(244,239,232,.92);max-width:20ch;text-shadow:0 2px 14px rgba(0,0,0,.9)}
+.ad .marca{text-shadow:0 2px 10px rgba(0,0,0,.8)}
+</style>
+</head>
+<body>
+<h1>SMOHU · Anuncios v1</h1>
+<p class="intro">Borrador de composición en el estilo de la referencia 2 (oscuro, cinematográfico, rojo y dorado). Los recuadros punteados son espacios para la foto generada en Higgsfield. Todo el texto es de las piezas de SMOHU; los precios entre corchetes no están confirmados y no deben publicarse.</p>
+
+<div class="grid">
+
+  <div class="caja">
+    <div class="marco"><div class="ad">
+      <img class="foto-img" src="imagenes/portada-a.jpg" alt="Humo y productos SMOHU sobre tabla"><div class="velo"></div>
+      <p class="marca">SMOHU</p>
+      <div><span class="n">18</span><h2>horas<br>de humo</h2></div>
+      <p class="lead">Leña de guayabo y acacia. Pídalo por WhatsApp.</p>
+    </div></div>
+    <p>1 · Portada (4:5). Foto: tabla con humo, sin texto en la imagen.</p>
+  </div>
+
+  <div class="caja">
+    <div class="marco"><div class="ad">
+      <img class="foto-img" src="imagenes/brisket-a.jpg" alt="Brisket SMOHU ahumado"><div class="velo"></div>
+      <div><p class="marca">SMOHU</p>
+      <h2>Brisket</h2></div>
+      <div class="bloque"><div><div class="peso">250 g</div><div class="pie">Tajado o en pulled</div></div><div><div class="precio">$40.000</div><div class="aviso">[confirmar con David]</div></div></div>
+    </div></div>
+    <p>2 · Producto (4:5). Brisket: leña de guayabo y acacia, empacado al vacío.</p>
+  </div>
+
+  <div class="caja">
+    <div class="marco"><div class="ad">
+      <img class="foto-img" src="imagenes/combo-a.jpg" alt="Combo SMOHU: tres bolsas"><div class="velo"></div>
+      <div><p class="marca">SMOHU</p>
+      <h2>Combo<br>SMOHU</h2></div>
+      <p class="lead">Brisket 250 g, Boston Butt 250 g y Sausage 500 g.</p>
+      <div class="bloque"><div><div class="peso">3 productos</div><div class="pie">Para compartir</div></div><div><div class="precio">$99.900</div><div class="aviso">[confirmar con David]</div></div></div>
+    </div></div>
+    <p>3 · Combo (4:5).</p>
+  </div>
+
+  <div class="caja">
+    <div class="marco"><div class="ad">
+      <img class="foto-img" src="imagenes/tabla-a.jpg" alt="Tabla con alitas, sausage y pork belly"><div class="velo"></div>
+      <div><p class="marca">SMOHU</p>
+      <h2>Arma<br>tu tabla</h2></div>
+      <p class="lead">Sausage, Pork Belly y BBQ Wings. Sin prender el fuego.</p>
+      <div class="boton">Pídala por WhatsApp</div>
+    </div></div>
+    <p>4 · Tabla (4:5). Precio por confirmar; sin precio visible.</p>
+  </div>
+
+</div>
+</body>
+</html>

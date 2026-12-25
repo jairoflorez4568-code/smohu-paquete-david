@@ -1,0 +1,13 @@
+{
+  "productos": [
+    { "nombre": "Brisket", "descripcion": "Carne de res ahumada artesanalmente al estilo SMOHU, por 18 horas. Tajado o en pulled.", "peso": "250 g", "precio": "$40.000" },
+    { "nombre": "Sausage", "descripcion": "Salchicha de brisket y boston butt, ahumada más de 6 horas. Tradicional o cheddar con jalapeño.", "peso": "500 g", "precio": "$50.000" },
+    { "nombre": "Boston Butt", "descripcion": "Corte del cuello de cerdo, ahumado más de 8 horas. Tajado o en pulled pork.", "peso": "250 g", "precio": "$25.000" },
+    { "nombre": "Killer Ribs", "descripcion": "Costillas de cerdo ahumadas más de 8 horas y bañadas en nuestra BBQ.", "peso": "500 g", "precio": "$55.000" },
+    { "nombre": "BBQ Wings", "descripcion": "Alitas de pollo ahumadas artesanalmente al estilo SMOHU, por más de 6 horas.", "peso": "300 g", "precio": "$25.000" },
+    { "nombre": "Pork Belly", "descripcion": "Panza de cerdo ahumada artesanalmente, por más de 8 horas.", "peso": "250 g", "precio": "$25.000" },
+    { "nombre": "Combo SMOHU", "descripcion": "Brisket 250 g, Boston Butt 250 g y Sausage 500 g. Uno de cada uno.", "peso": "3 productos", "precio": "$99.900" },
+    { "nombre": "Pavo SMOHU (pechuga)", "descripcion": "Pechuga de pavo ahumada y empacada al vacío.", "peso": "250 g", "precio": "$40.000" },
+    { "nombre": "Pavo SMOHU (completo)", "descripcion": "Pavo ahumado completo, por encargo. Alcanza para unas 6 personas.", "peso": "Completo", "precio": "$400.000" }
+  ]
+}
